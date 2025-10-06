@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bat-wicket-ball game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Bat Wicket and Ball Game</h1>
+    
+    <div class="button">
+        <button class="first" onclick="
+        //function calling.........
+        let computerChoice = generateComputerChoice(); 
+        result= getresult('Bat🏏',computerChoice);
+        showresult('Bat🏏',computerChoice,result);
+        "> 
+        <img src="images/image1.webp" alt="bat" class="choice-image">
+        </button>
+
+        <button class="first" onclick="
+        //function calling.........
+        computerChoice=generateComputerChoice();
+        result=getresult('Ball⚾',computerChoice);
+        showresult('Ball⚾',computerChoice,result);  
+        "> 
+        <img src="images/image4.jpg" alt="ball" class="choice-image">
+        </button>
+
+        <button class="first" onclick="
+        //function calling
+        computerChoice=generateComputerChoice();
+        result=getresult('Wicket',computerChoice);
+        showresult('Wicket',computerChoice,result); 
+        "> <img src="images/image5.jpg" alt="wicket" class="choice-image"> 
+        </button>
+    </div>
+    <hr>
+    <div id="user"> </div>
+    <hr>
+    <div id="computer"> </div>
+    <hr>
+    <div id="results"> </div>
+    <hr>
+    <div id="score"> </div>
+
+    <div>
+        <button class="fourth" onclick="localStorage.clear() 
+        resetscore();">New Game</button>
+    </div>
+
+    <script src="script.js"> </script>
+</body>
+</html>
